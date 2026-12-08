@@ -6,7 +6,7 @@ All-Optical NV Diamond Thermometry via Interpretable Deep Learning*.
 This code-only package contains three files: this README, `cnn_sensor_A.py`, and
 `requirements.txt`. Data, model weights, and saved preprocessing are not included.
 It evaluates an existing trained model; it does not train or tune a CNN.
-The original internal "Sensor2" folder corresponds to Sensor A in this workflow.
+
 
 ## Connection to the manuscript
 
